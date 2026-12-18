@@ -32,3 +32,13 @@
 **Failed:** nenhum
 **Rules:** vide `docs/ENGINEERING_RULES.md`
 **Ideas:** vide `docs/IDEAS.md`
+
+**LOCAL-001 (2026-10-23):** Implementação local de privilégios e conflitos integrada; build/testes Windows aprovados. Em homologação: fluxos administrativos reais, execução nativa Linux/macOS e revisão independente. Ver PRIVILEGES_AND_CONFLICTS.md.
+
+**LOCAL-002 (2026-10-23):** Histórico persistente e desfazer link integrados; restauração com SHA-256 e cópia de segurança preservada no destino. 43 testes Windows elevados aprovados; executável raiz atualizado e aberto. Requisitos: HISTORY_REQUIREMENTS.md.
+
+**LOCAL-003 (2026-10-23):** Seleção de múltiplos discos/pastas e importação de links preexistentes integradas ao histórico; build e testes Windows aprovados; executável atualizado/reaberto. Ver DISK_SCAN_REQUIREMENTS.md.
+
+**LOCAL-004 (2026-10-23):** Links conhecidos de sistema/compatibilidade ocultos por padrão, opção de consulta e reversão protegida; testes Windows aprovados. Ver SYSTEM_LINK_FILTER.md.
+
+**DOCS-001 (2026-12-18):** `README.md` redesenhado com ativos visuais Synthetic Hyperdrive em `assets/` (`linkmover-icon.png`, `linkmover-banner.png`, `linkmover-architecture.png`), badges atualizados e vitrine de casos de uso reais.
